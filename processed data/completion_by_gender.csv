@@ -1,7 +1,5 @@
-gender_group,variation,total_visits,completed_visits,unique_clients,completion_rate
-Female,Control,10442,5028,7542,48.15
-Female,Test,12195,6877,8716,56.39
-Male,Control,11094,5540,7970,49.94
-Male,Test,12661,7597,8977,60.0
-Unknown,Control,10707,5520,8020,51.56
-Unknown,Test,12348,7317,9275,59.26
+gender_group,variation,total_visits,completed_visits,unique_clients,incomplete_visits,completion_rate
+Female,Control,10442,4571,7542,5871,43.78
+Female,Test,12195,5552,8716,6643,45.53
+Male,Control,11094,5082,7970,6012,45.81
+Male,Test,12661,6081,8977,6580,48.03
