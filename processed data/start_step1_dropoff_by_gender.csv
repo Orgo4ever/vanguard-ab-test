@@ -1,0 +1,5 @@
+gender_group,variation,total_visits,start_reached,step_1_reached,unique_clients,dropoff_count,dropoff_rate
+Female,Control,10442,9985,7510,7542,2475,24.79
+Female,Test,12195,10835,9230,8716,1605,14.81
+Male,Control,11094,10638,8101,7970,2537,23.85
+Male,Test,12661,11122,9488,8977,1634,14.69
