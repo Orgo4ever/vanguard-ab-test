@@ -1,0 +1,7 @@
+age_group,variation,total_visits,start_reached,step_1_reached,unique_clients,dropoff_count,dropoff_rate
+Under 40,Control,10634,10281,8049,8351,2232,21.71
+Under 40,Test,12407,11372,9777,9853,1595,14.03
+40–59,Control,12544,12037,9177,9234,2860,23.76
+40–59,Test,14435,12951,11048,10491,1903,14.69
+60+,Control,9057,8637,6362,5941,2275,26.34
+60+,Test,10348,8883,7509,6617,1374,15.47
