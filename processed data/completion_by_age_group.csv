@@ -1,0 +1,7 @@
+age_group,variation,total_visits,completed_visits,unique_clients,incomplete_visits,completion_rate
+Under 40,Control,10634,5431,8351,5203,51.07
+Under 40,Test,12407,6865,9853,5542,55.33
+40–59,Control,12544,5978,9234,6566,47.66
+40–59,Test,14435,7008,10491,7427,48.55
+60+,Control,9057,3410,5941,5647,37.65
+60+,Test,10348,4018,6617,6330,38.83
