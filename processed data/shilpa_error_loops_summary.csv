@@ -1,0 +1,11 @@
+variation,process_step,total_clicks,unique_visits,avg_clicks_per_visit
+Control,confirm,17336,16046,1.08
+Control,start,45380,30910,1.47
+Control,step_1,29544,23548,1.25
+Control,step_2,25773,20138,1.28
+Control,step_3,22503,18300,1.23
+Test,confirm,25600,21731,1.18
+Test,start,55773,33157,1.68
+Test,step_1,38666,28285,1.37
+Test,step_2,30899,24503,1.26
+Test,step_3,25761,22186,1.16
